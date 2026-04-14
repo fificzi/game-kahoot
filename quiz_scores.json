@@ -1,0 +1,102 @@
+[
+  {
+    "date": "2025-06-16 19:04",
+    "points": 90,
+    "level": "trudny"
+  },
+  {
+    "date": "2025-06-16 19:12",
+    "points": 20,
+    "level": "sredni"
+  },
+  {
+    "date": "2025-06-16 19:13",
+    "points": 40,
+    "level": "ekspert"
+  },
+  {
+    "date": "2025-06-16 19:13",
+    "points": 60,
+    "level": "trudny"
+  },
+  {
+    "date": "2025-06-16 19:15",
+    "points": 90,
+    "level": "trudny"
+  },
+  {
+    "date": "2025-06-16 19:19",
+    "points": 120,
+    "level": "ekspert"
+  },
+  {
+    "date": "2025-06-16 19:46",
+    "points": 100,
+    "level": "sredni"
+  },
+  {
+    "date": "2025-06-16 23:20",
+    "points": 50,
+    "level": "easy"
+  },
+  {
+    "date": "2025-06-16 23:21",
+    "points": 30,
+    "level": "easy"
+  },
+  {
+    "date": "2025-06-17 00:08",
+    "points": 100,
+    "level": "medium"
+  },
+  {
+    "date": "2025-06-17 00:16",
+    "points": 40,
+    "level": "easy"
+  },
+  {
+    "date": "2025-06-17 00:16",
+    "points": 160,
+    "level": "expert"
+  },
+  {
+    "date": "2025-06-17 00:37",
+    "points": 120,
+    "level": "hard"
+  },
+  {
+    "date": "2025-06-17 00:46",
+    "points": 150,
+    "level": "hard"
+  },
+  {
+    "date": "2025-06-17 00:47",
+    "points": 200,
+    "level": "expert"
+  },
+  {
+    "date": "2025-06-17 13:39",
+    "points": 90,
+    "level": "hard"
+  },
+  {
+    "date": "2025-06-17 16:31",
+    "points": 30,
+    "level": "easy"
+  },
+  {
+    "date": "2025-06-17 16:31",
+    "points": 80,
+    "level": "expert"
+  },
+  {
+    "date": "2025-06-17 16:39",
+    "points": 40,
+    "level": "easy"
+  },
+  {
+    "date": "2025-06-17 16:39",
+    "points": 120,
+    "level": "expert"
+  }
+]

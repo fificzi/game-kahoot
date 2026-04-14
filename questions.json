@@ -1,0 +1,241 @@
+[
+  {
+    "question": "Jaki jest największy ocean na Ziemi?",
+    "answers": [
+      {"text": "Ocean Atlantycki", "color": "blue", "shape": "diamond"},
+      {"text": "Ocean Indyjski", "color": "yellow", "shape": "square"},
+      {"text": "Ocean Arktyczny", "color": "red", "shape": "triangle"},
+      {"text": "Ocean Spokojny", "color": "green", "shape": "circle"}
+    ],
+    "correct": 3,
+    "level": "easy",
+    "image": "0.png"
+  },
+  {
+    "question": "Które zwierzę jest największe na świecie?",
+    "answers": [
+      {"text": "Słoń afrykański", "color": "red", "shape": "triangle"},
+      {"text": "Żyrafa", "color": "blue", "shape": "diamond"},
+      {"text": "Płetwal błękitny", "color": "green", "shape": "circle"},
+      {"text": "Rekin wielorybi", "color": "yellow", "shape": "square"}
+    ],
+    "correct": 2,
+    "level": "easy",
+    "image": "1.png"
+  },
+  {
+    "question": "Które państwo ma największą powierzchnię?",
+    "answers": [
+      {"text": "Rosja", "color": "green", "shape": "circle"},
+      {"text": "Kanada", "color": "red", "shape": "triangle"},
+      {"text": "Chiny", "color": "yellow", "shape": "square"},
+      {"text": "USA", "color": "blue", "shape": "diamond"}
+    ],
+    "correct": 0,
+    "level": "easy",
+    "image": "2.png"
+  },
+  {
+    "question": "Ile dni ma rok przestępny?",
+    "answers": [
+      {"text": "366", "color": "blue", "shape": "diamond"},
+      {"text": "365", "color": "green", "shape": "circle"},
+      {"text": "364", "color": "yellow", "shape": "square"},
+      {"text": "360", "color": "red", "shape": "triangle"}
+    ],
+    "correct": 0,
+    "level": "easy",
+    "image": "3.png"
+  },
+  {
+    "question": "Które miasto jest stolicą Australii?", "answers": [
+      {"text": "Canberra", "color": "green", "shape": "circle"},
+      {"text": "Sydney", "color": "blue", "shape": "diamond"},
+      {"text": "Melbourne", "color": "yellow", "shape": "square"},
+      {"text": "Perth", "color": "red", "shape": "triangle"}
+    ],
+    "correct": 0,
+    "level": "easy",
+    "image": "4.png"
+  },
+  {
+    "question": "Który pierwiastek chemiczny oznaczamy symbolem 'Fe'?",
+    "answers": [
+      {"text": "Fosfor", "color": "yellow", "shape": "square"},
+      {"text": "Fluor", "color": "blue", "shape": "diamond"},
+      {"text": "Żelazo", "color": "green", "shape": "circle"},
+      {"text": "Franc", "color": "red", "shape": "triangle"}
+    ],
+    "correct": 2,
+    "level": "medium",
+    "image": "5.png"
+  },
+  {
+    "question": "Jaka planeta jest najbliżej Słońca?",
+    "answers": [
+      {"text": "Wenus", "color": "yellow", "shape": "square"},
+      {"text": "Merkury", "color": "green", "shape": "circle"},
+      {"text": "Mars", "color": "red", "shape": "triangle"},
+      {"text": "Ziemia", "color": "blue", "shape": "diamond"}
+    ],
+    "correct": 1,
+    "level": "medium",
+    "image": "6.png"
+  },
+  {
+    "question": "W którym roku wybuchła II wojna światowa?",
+    "answers": [
+      {"text": "1918", "color": "blue", "shape": "diamond"},
+      {"text": "1945", "color": "red", "shape": "triangle"},
+      {"text": "1939", "color": "green", "shape": "circle"},
+      {"text": "1920", "color": "yellow", "shape": "square"}
+    ],
+    "correct": 2,
+    "level": "medium",
+    "image": "7.png"
+  },
+  {
+    "question": "Jak nazywa się największa pustynia świata?",
+    "answers": [
+      {"text": "Sahara", "color": "green", "shape": "circle"},
+      {"text": "Gobi", "color": "yellow", "shape": "square"},
+      {"text": "Kalahari", "color": "blue", "shape": "diamond"},
+      {"text": "Atakama", "color": "red", "shape": "triangle"}
+    ],
+    "correct": 0,
+    "level": "medium",
+    "image": "8.png"
+  },
+  {
+    "question": "Jakie jest największe jezioro świata pod względem powierzchni?",
+    "answers": [
+      {"text": "Jezioro Wiktorii", "color": "yellow", "shape": "square"},
+      {"text": "Morze Kaspijskie", "color": "green", "shape": "circle"},
+      {"text": "Jezioro Bajkał", "color": "blue", "shape": "diamond"},
+      {"text": "Jezioro Górne", "color": "red", "shape": "triangle"}
+    ],
+    "correct": 1,
+    "level": "medium",
+    "image": "9.png"
+  },
+  {
+    "question": "Jak nazywa się proces, w którym rośliny zamieniają energię słoneczną w energię chemiczną?",
+    "answers": [
+      {"text": "Oddychanie", "color": "red", "shape": "triangle"},
+      {"text": "Fotosynteza", "color": "green", "shape": "circle"},
+      {"text": "Fermentacja", "color": "yellow", "shape": "square"},
+      {"text": "Kondensacja", "color": "blue", "shape": "diamond"}
+    ],
+    "correct": 1,
+    "level": "hard",
+    "image": "10.png"
+  },
+  {
+    "question": "Który kraj ma najwięcej ludności na świecie?",
+    "answers": [
+      {"text": "Indie", "color": "red", "shape": "triangle"},
+      {"text": "USA", "color": "yellow", "shape": "square"},
+      {"text": "Chiny", "color": "green", "shape": "circle"},
+      {"text": "Indonezja", "color": "blue", "shape": "diamond"}
+    ],
+    "correct": 0,
+    "level": "hard",
+    "image": "11.png"
+  },
+  {
+    "question": "Który pierwiastek jest podstawowym składnikiem powietrza?",
+    "answers": [
+      {"text": "Tlen", "color": "green", "shape": "circle"},
+      {"text": "Azot", "color": "blue", "shape": "diamond"},
+      {"text": "Wodór", "color": "yellow", "shape": "square"},
+      {"text": "Dwutlenek węgla", "color": "red", "shape": "triangle"}
+    ],
+    "correct": 1,
+    "level": "hard",
+    "image": "12.png"
+  },
+  {
+    "question": "Jak nazywa się największy kontynent na Ziemi?",
+    "answers": [
+      {"text": "Afryka", "color": "yellow", "shape": "square"},
+      {"text": "Europa", "color": "blue", "shape": "diamond"},
+      {"text": "Azja", "color": "green", "shape": "circle"},
+      {"text": "Ameryka Południowa", "color": "red", "shape": "triangle"}
+    ],
+    "correct": 2,
+    "level": "hard",
+    "image": "13.png"
+  },
+  {
+    "question": "Jak nazywa się największa wyspa na świecie?",
+    "answers": [
+      {"text": "Grenlandia", "color": "green", "shape": "circle"},
+      {"text": "Nowa Gwinea", "color": "yellow", "shape": "square"},
+      {"text": "Borneo", "color": "red", "shape": "triangle"},
+      {"text": "Madagaskar", "color": "blue", "shape": "diamond"}
+    ],
+    "correct": 0,
+    "level": "hard",
+    "image": "14.png"
+  },
+  {
+    "question": "Jak nazywa się najdłuższa rzeka świata?",
+    "answers": [
+      {"text": "Amazonka", "color": "green", "shape": "circle"},
+      {"text": "Nil", "color": "blue", "shape": "diamond"},
+      {"text": "Jangcy", "color": "yellow", "shape": "square"},
+      {"text": "Missisipi", "color": "red", "shape": "triangle"}
+    ],
+    "correct": 1,
+    "level": "expert",
+    "image": "15.png"
+  },
+  {
+    "question": "Który z wymienionych metali jest najlżejszy?",
+    "answers": [
+      {"text": "Lit", "color": "green", "shape": "circle"},
+      {"text": "Żelazo", "color": "red", "shape": "triangle"},
+      {"text": "Ołów", "color": "yellow", "shape": "square"},
+      {"text": "Srebro", "color": "blue", "shape": "diamond"}
+    ],
+    "correct": 0,
+    "level": "expert",
+    "image": "16.png"
+  },
+  {
+    "question": "Który z wymienionych krajów posiada najwięcej wysp?",
+    "answers": [
+      {"text": "Indonezja", "color": "green", "shape": "circle"},
+      {"text": "Szwecja", "color": "yellow", "shape": "square"},
+      {"text": "Filipiny", "color": "red", "shape": "triangle"},
+      {"text": "Japonia", "color": "blue", "shape": "diamond"}
+    ],
+    "correct": 1,
+    "level": "expert",
+    "image": "17.png"
+  },
+  {
+    "question": "Jaki gaz jest głównym składnikiem atmosfery Marsa?",
+    "answers": [
+      {"text": "Dwutlenek węgla", "color": "green", "shape": "circle"},
+      {"text": "Azot", "color": "blue", "shape": "diamond"},
+      {"text": "Tlen", "color": "yellow", "shape": "square"},
+      {"text": "Metan", "color": "red", "shape": "triangle"}
+    ],
+    "correct": 0,
+    "level": "expert",
+    "image": "18.png"
+    },
+    {
+    "question": "Jakiego koloru jest chlorofil?",
+    "answers": [
+      {"text": "Zielony", "color": "green", "shape": "circle"},
+      {"text": "Czerwony", "color": "red", "shape": "triangle"},
+      {"text": "Niebieski", "color": "blue", "shape": "diamond"},
+      {"text": "Żółty", "color": "yellow", "shape": "square"}
+    ],
+    "correct": 0,
+    "level": "expert",
+      "image": "19.png"
+  }
+]
